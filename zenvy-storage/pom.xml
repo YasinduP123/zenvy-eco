@@ -8,7 +8,7 @@
         <groupId>io.github.YasiduP123</groupId>
         <artifactId>zenvy-eco</artifactId>
         <version>1.0.0</version>
-        <relativePath>../pom.xml</relativePath>
+        <relativePath>jar</relativePath>
     </parent>
 
     <artifactId>zenvy-storage</artifactId>
