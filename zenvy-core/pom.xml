@@ -5,10 +5,10 @@
 
     <!-- Parent ලෙස root project එක ලබා දෙන්න -->
     <parent>
-        <groupId>io.github.YasiduP123</groupId>
+        <groupId>io.github.yasidup123</groupId>
         <artifactId>zenvy-eco</artifactId>
         <version>1.0.0</version>
-        <relativePath>jar</relativePath>
+        <relativePath>../pom.xml</relativePath>
     </parent>
 
     <artifactId>zenvy-core</artifactId>
